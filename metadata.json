@@ -1,0 +1,6 @@
+{
+  "name": "Android App Starter",
+  "description": "A clean, GitHub-ready Android project template using Jetpack Compose and modern Android best practices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
